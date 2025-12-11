@@ -1,0 +1,337 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr USLetter 11000 8500
+encoding utf-8
+Sheet 2 4
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Interface_CAN_LIN:MCP2551-I-SN U4
+U 1 1 5AAF044B
+P 7050 3050
+F 0 "U4" H 6650 3400 50  0000 L CNN
+F 1 "MCP2551-I/SN" H 7150 3400 50  0000 L CNN
+F 2 "Package_DIP:DIP-8_W7.62mm" H 7050 2550 50  0001 C CIN
+F 3 "" H 7050 3050 50  0001 C CNN
+	1    7050 3050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:Crystal X2
+U 1 1 5AAF95D5
+P 3350 4000
+F 0 "X2" H 3350 4150 50  0000 C CNN
+F 1 "Crystal" H 3350 3850 50  0001 C CNN
+F 2 "Crystal:Crystal_SMD_HC49-SD" H 3350 4000 50  0001 C CNN
+F 3 "" H 3350 4000 50  0001 C CNN
+	1    3350 4000
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:C C9
+U 1 1 5AAF95DC
+P 2900 3750
+F 0 "C9" V 2950 3800 50  0000 L CNN
+F 1 "22pF" V 2750 3650 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 2938 3600 50  0001 C CNN
+F 3 "" H 2900 3750 50  0001 C CNN
+	1    2900 3750
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:C C10
+U 1 1 5AAF95E3
+P 2900 4250
+F 0 "C10" V 2950 4300 50  0000 L CNN
+F 1 "22pF" V 2750 4150 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 2938 4100 50  0001 C CNN
+F 3 "" H 2900 4250 50  0001 C CNN
+	1    2900 4250
+	0    1    1    0   
+$EndComp
+NoConn ~ 3900 3950
+Text GLabel 2550 2050 0    60   Input ~ 0
+5V
+$Comp
+L Device:C C12
+U 1 1 5AAF9924
+P 6250 2300
+F 0 "C12" V 6100 2250 50  0000 L CNN
+F 1 "0.1uF" V 6400 2200 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 6288 2150 50  0001 C CNN
+F 3 "" H 6250 2300 50  0001 C CNN
+	1    6250 2300
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:C C11
+U 1 1 5AAF9A45
+P 3450 2300
+F 0 "C11" V 3300 2250 50  0000 L CNN
+F 1 "0.1uF" V 3600 2200 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 3488 2150 50  0001 C CNN
+F 3 "" H 3450 2300 50  0001 C CNN
+	1    3450 2300
+	-1   0    0    1   
+$EndComp
+$Comp
+L power:GND #PWR012
+U 1 1 5AAF9AF5
+P 3450 2550
+F 0 "#PWR012" H 3450 2300 50  0001 C CNN
+F 1 "GND" H 3450 2400 50  0000 C CNN
+F 2 "" H 3450 2550 50  0000 C CNN
+F 3 "" H 3450 2550 50  0000 C CNN
+	1    3450 2550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R7
+U 1 1 5AAF9B70
+P 5450 4150
+F 0 "R7" V 5530 4150 50  0000 C CNN
+F 1 "10K" V 5350 4150 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 5380 4150 50  0001 C CNN
+F 3 "" H 5450 4150 50  0001 C CNN
+	1    5450 4150
+	0    1    1    0   
+$EndComp
+NoConn ~ 6550 3150
+$Comp
+L Device:R R8
+U 1 1 5AAF9E45
+P 6350 3750
+F 0 "R8" V 6430 3750 50  0000 C CNN
+F 1 "10K" V 6250 3750 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 6280 3750 50  0001 C CNN
+F 3 "" H 6350 3750 50  0001 C CNN
+	1    6350 3750
+	1    0    0    1   
+$EndComp
+Text GLabel 5350 3550 2    60   Input ~ 0
+INT
+NoConn ~ 5100 3850
+NoConn ~ 5100 3950
+$Comp
+L Interface_CAN_LIN:MCP2515-xSO U3
+U 1 1 5AAFA717
+P 4500 3550
+F 0 "U3" H 4100 4325 50  0000 R CNN
+F 1 "MCP2515-I/P" H 5250 4350 50  0000 R TNN
+F 2 "Package_DIP:DIP-18_W7.62mm" H 4500 2650 50  0001 C CIN
+F 3 "https://www.digikey.com/en/products/detail/microchip-technology/MCP2515-I-P/593000" H 4600 2750 50  0001 C CNN
+	1    4500 3550
+	1    0    0    -1  
+$EndComp
+NoConn ~ 5100 3650
+NoConn ~ 5100 3750
+NoConn ~ 5100 4050
+$Comp
+L Device:R R9
+U 1 1 5AAFB21D
+P 8100 3700
+F 0 "R9" V 8180 3700 50  0000 C CNN
+F 1 "120R" V 8000 3700 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 8030 3700 50  0001 C CNN
+F 3 "" H 8100 3700 50  0001 C CNN
+	1    8100 3700
+	0    -1   1    0   
+$EndComp
+Wire Wire Line
+	3050 3750 3350 3750
+Wire Wire Line
+	3050 4250 3350 4250
+Wire Wire Line
+	3650 4250 3650 3850
+Wire Wire Line
+	3650 3850 3900 3850
+Wire Wire Line
+	3350 3850 3350 3750
+Connection ~ 3350 3750
+Wire Wire Line
+	3350 4150 3350 4250
+Connection ~ 3350 4250
+Wire Wire Line
+	2550 3750 2550 4250
+Wire Wire Line
+	2550 3750 2750 3750
+Wire Wire Line
+	2550 4250 2750 4250
+Connection ~ 2550 4250
+Wire Wire Line
+	4500 4350 4500 4550
+Wire Wire Line
+	2550 2050 3450 2050
+Wire Wire Line
+	5800 2050 4500 2050
+Wire Wire Line
+	4500 2050 4500 2750
+Wire Wire Line
+	3450 2150 3450 2050
+Connection ~ 3450 2050
+Wire Wire Line
+	6250 2150 6250 2050
+Connection ~ 6250 2050
+Wire Wire Line
+	3450 2450 3450 2550
+Wire Wire Line
+	6250 2450 6250 2550
+Wire Wire Line
+	5100 4150 5300 4150
+Wire Wire Line
+	5600 4150 5800 4150
+Wire Wire Line
+	5800 4150 5800 2050
+Connection ~ 4500 2050
+Wire Wire Line
+	5100 2950 6550 2950
+Wire Wire Line
+	5100 3050 6350 3050
+Wire Wire Line
+	6350 3050 6350 2850
+Wire Wire Line
+	6350 2850 6550 2850
+Wire Wire Line
+	7050 2050 7050 2650
+Connection ~ 5800 2050
+Wire Wire Line
+	7050 3450 7050 4550
+Wire Wire Line
+	6350 3250 6350 3600
+Wire Wire Line
+	6350 3250 6550 3250
+Wire Wire Line
+	6350 3900 6350 4550
+Wire Wire Line
+	5100 3550 5350 3550
+Wire Wire Line
+	8350 3600 8500 3600
+Wire Wire Line
+	7950 3700 7750 3700
+Text GLabel 8600 2950 2    60   Input ~ 0
+CAN_HI
+Text GLabel 8600 3150 2    60   Input ~ 0
+CAN_LO
+Wire Wire Line
+	7550 2950 8350 2950
+Wire Wire Line
+	7550 3150 7750 3150
+Wire Wire Line
+	8350 3600 8350 2950
+Connection ~ 8350 2950
+Wire Wire Line
+	7750 3700 7750 3150
+Connection ~ 7750 3150
+Wire Wire Line
+	3350 3750 3900 3750
+Wire Wire Line
+	3350 4250 3650 4250
+Wire Wire Line
+	2550 4250 2550 4550
+Wire Wire Line
+	3450 2050 4500 2050
+Wire Wire Line
+	6250 2050 7050 2050
+Wire Wire Line
+	5800 2050 6250 2050
+Wire Wire Line
+	8350 2950 8600 2950
+Wire Wire Line
+	7750 3150 8600 3150
+$Comp
+L power:GND #PWR010
+U 1 1 5E16A6E5
+P 2550 4550
+F 0 "#PWR010" H 2550 4300 50  0001 C CNN
+F 1 "GND" H 2550 4400 50  0000 C CNN
+F 2 "" H 2550 4550 50  0000 C CNN
+F 3 "" H 2550 4550 50  0000 C CNN
+	1    2550 4550
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR011
+U 1 1 5E16AA79
+P 4500 4550
+F 0 "#PWR011" H 4500 4300 50  0001 C CNN
+F 1 "GND" H 4500 4400 50  0000 C CNN
+F 2 "" H 4500 4550 50  0000 C CNN
+F 3 "" H 4500 4550 50  0000 C CNN
+	1    4500 4550
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR014
+U 1 1 5E16AD94
+P 6350 4550
+F 0 "#PWR014" H 6350 4300 50  0001 C CNN
+F 1 "GND" H 6350 4400 50  0000 C CNN
+F 2 "" H 6350 4550 50  0000 C CNN
+F 3 "" H 6350 4550 50  0000 C CNN
+	1    6350 4550
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR015
+U 1 1 5E16B7CD
+P 7050 4550
+F 0 "#PWR015" H 7050 4300 50  0001 C CNN
+F 1 "GND" H 7050 4400 50  0000 C CNN
+F 2 "" H 7050 4550 50  0000 C CNN
+F 3 "" H 7050 4550 50  0000 C CNN
+	1    7050 4550
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR013
+U 1 1 5E16B9E1
+P 6250 2550
+F 0 "#PWR013" H 6250 2300 50  0001 C CNN
+F 1 "GND" H 6250 2400 50  0000 C CNN
+F 2 "" H 6250 2550 50  0000 C CNN
+F 3 "" H 6250 2550 50  0000 C CNN
+	1    6250 2550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Jumper:Jumper_2_Bridged CAN_TERM_1
+U 1 1 5E3ECC1D
+P 8700 3600
+F 0 "CAN_TERM_1" H 8700 3700 50  0000 C CNN
+F 1 "JUMPER" H 8700 3704 50  0001 C CNN
+F 2 "Jumper:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm" H 8700 3600 50  0001 C CNN
+F 3 "~" H 8700 3600 50  0001 C CNN
+	1    8700 3600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9000 3700 9000 3600
+Wire Wire Line
+	9000 3600 8900 3600
+Wire Wire Line
+	8250 3700 9000 3700
+Wire Wire Line
+	2550 3250 3900 3250
+Wire Wire Line
+	3900 3150 2550 3150
+Wire Wire Line
+	2550 3050 3900 3050
+Wire Wire Line
+	2550 2950 3900 2950
+Text GLabel 2550 3250 0    60   Input ~ 0
+SCK
+Text GLabel 2550 3150 0    60   Input ~ 0
+SS
+Text GLabel 2550 3050 0    60   Input ~ 0
+MISO
+Text GLabel 2550 2950 0    60   Input ~ 0
+MOSI
+$EndSCHEMATC

@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "stack-temp-pcb-rescue")(type "Legacy")(uri "${KIPRJMOD}/bin-temp-pcb-rescue.lib")(options "")(descr ""))
+  (lib (name "flame-weeder-pcb-rescue")(type "KiCad")(uri "${KIPRJMOD}/flame-weeder-pcb-rescue.kicad_sym")(options "")(descr ""))
+)

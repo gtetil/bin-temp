@@ -1,0 +1,687 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr USLetter 11000 8500
+encoding utf-8
+Sheet 4 4
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L _GARRETTS_PARTS:BTN8962TA IC?
+U 1 1 5E3576DF
+P 8850 5000
+AR Path="/5E2CDBE5/5E3576DF" Ref="IC?"  Part="1" 
+AR Path="/5E353804/5E3576DF" Ref="IC1"  Part="1" 
+F 0 "IC1" H 8600 5450 60  0000 C CNN
+F 1 "BTN8962TA" H 8600 4550 60  0000 C CNN
+F 2 "_GARRETTS_PARTS:TO-263-7_TabPin8" H 9000 4600 60  0001 C CNN
+F 3 "" H 9000 4600 60  0001 C CNN
+	1    8850 5000
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 5E3576E5
+P 7400 4700
+AR Path="/5E2CDBE5/5E3576E5" Ref="R?"  Part="1" 
+AR Path="/5E353804/5E3576E5" Ref="R17"  Part="1" 
+F 0 "R17" V 7500 4700 50  0000 C CNN
+F 1 "10K, 0.1W" V 7300 4700 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 7330 4700 50  0001 C CNN
+F 3 "~" H 7400 4700 50  0001 C CNN
+	1    7400 4700
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 5E3576EB
+P 7400 5000
+AR Path="/5E2CDBE5/5E3576EB" Ref="R?"  Part="1" 
+AR Path="/5E353804/5E3576EB" Ref="R18"  Part="1" 
+F 0 "R18" V 7500 5000 50  0000 C CNN
+F 1 "10K, 0.1W" V 7300 5000 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 7330 5000 50  0001 C CNN
+F 3 "~" H 7400 5000 50  0001 C CNN
+	1    7400 5000
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	7550 4700 8450 4700
+Wire Wire Line
+	7550 5000 7850 5000
+Wire Wire Line
+	7850 5000 7850 4900
+Wire Wire Line
+	7850 4900 8450 4900
+Text GLabel 6900 5000 0    60   Input ~ 0
+PWM_EN
+$Comp
+L power:GND #PWR?
+U 1 1 5E3576F7
+P 8950 5950
+AR Path="/5E3576F7" Ref="#PWR?"  Part="1" 
+AR Path="/5E2CDBE5/5E3576F7" Ref="#PWR?"  Part="1" 
+AR Path="/5E353804/5E3576F7" Ref="#PWR029"  Part="1" 
+F 0 "#PWR029" H 8950 5700 50  0001 C CNN
+F 1 "GND" H 8950 5800 50  0000 C CNN
+F 2 "" H 8950 5950 50  0000 C CNN
+F 3 "" H 8950 5950 50  0000 C CNN
+	1    8950 5950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8100 5100 8450 5100
+$Comp
+L power:GND #PWR?
+U 1 1 5E357705
+P 8100 5950
+AR Path="/5E357705" Ref="#PWR?"  Part="1" 
+AR Path="/5E2CDBE5/5E357705" Ref="#PWR?"  Part="1" 
+AR Path="/5E353804/5E357705" Ref="#PWR028"  Part="1" 
+F 0 "#PWR028" H 8100 5700 50  0001 C CNN
+F 1 "GND" H 8100 5800 50  0000 C CNN
+F 2 "" H 8100 5950 50  0000 C CNN
+F 3 "" H 8100 5950 50  0000 C CNN
+	1    8100 5950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8950 5950 8950 5500
+$Comp
+L Device:R R?
+U 1 1 5E35770D
+P 7750 5650
+AR Path="/5E2CDBE5/5E35770D" Ref="R?"  Part="1" 
+AR Path="/5E353804/5E35770D" Ref="R20"  Part="1" 
+F 0 "R20" V 7850 5650 50  0000 C CNN
+F 1 "1K, 0.1W" V 7650 5650 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 7680 5650 50  0001 C CNN
+F 3 "~" H 7750 5650 50  0001 C CNN
+	1    7750 5650
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 5E357713
+P 7400 5300
+AR Path="/5E2CDBE5/5E357713" Ref="R?"  Part="1" 
+AR Path="/5E353804/5E357713" Ref="R19"  Part="1" 
+F 0 "R19" V 7500 5300 50  0000 C CNN
+F 1 "22.1K, 0.1W" V 7300 5300 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 7330 5300 50  0001 C CNN
+F 3 "~" H 7400 5300 50  0001 C CNN
+	1    7400 5300
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	7550 5300 7750 5300
+Wire Wire Line
+	7750 5500 7750 5300
+Connection ~ 7750 5300
+Wire Wire Line
+	7750 5300 8450 5300
+$Comp
+L power:GND #PWR?
+U 1 1 5E35771D
+P 7750 5950
+AR Path="/5E35771D" Ref="#PWR?"  Part="1" 
+AR Path="/5E2CDBE5/5E35771D" Ref="#PWR?"  Part="1" 
+AR Path="/5E353804/5E35771D" Ref="#PWR027"  Part="1" 
+F 0 "#PWR027" H 7750 5700 50  0001 C CNN
+F 1 "GND" H 7750 5800 50  0000 C CNN
+F 2 "" H 7750 5950 50  0000 C CNN
+F 3 "" H 7750 5950 50  0000 C CNN
+	1    7750 5950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7750 5800 7750 5950
+$Comp
+L Device:C C?
+U 1 1 5E357724
+P 7050 5650
+AR Path="/5E2CDBE5/5E357724" Ref="C?"  Part="1" 
+AR Path="/5E353804/5E357724" Ref="C26"  Part="1" 
+F 0 "C26" H 7165 5696 50  0000 L CNN
+F 1 "1nF, 50V" H 7165 5605 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 7088 5500 50  0001 C CNN
+F 3 "~" H 7050 5650 50  0001 C CNN
+	1    7050 5650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7050 5500 7050 5300
+Wire Wire Line
+	7050 5300 7250 5300
+Text GLabel 6900 5300 0    60   Input ~ 0
+MTR_AMPS
+Wire Wire Line
+	6900 5000 7250 5000
+Wire Wire Line
+	6900 5300 7050 5300
+Connection ~ 7050 5300
+$Comp
+L power:GND #PWR?
+U 1 1 5E357730
+P 7050 5950
+AR Path="/5E357730" Ref="#PWR?"  Part="1" 
+AR Path="/5E2CDBE5/5E357730" Ref="#PWR?"  Part="1" 
+AR Path="/5E353804/5E357730" Ref="#PWR026"  Part="1" 
+F 0 "#PWR026" H 7050 5700 50  0001 C CNN
+F 1 "GND" H 7050 5800 50  0000 C CNN
+F 2 "" H 7050 5950 50  0000 C CNN
+F 3 "" H 7050 5950 50  0000 C CNN
+	1    7050 5950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7050 5800 7050 5950
+Text GLabel 9500 4900 2    60   Input ~ 0
+PWM_OUT
+Wire Wire Line
+	9250 4900 9350 4900
+Wire Wire Line
+	9250 5100 9350 5100
+Wire Wire Line
+	9350 5100 9350 4900
+Connection ~ 9350 4900
+Wire Wire Line
+	9350 4900 9500 4900
+$Comp
+L Device:C C?
+U 1 1 5E35773D
+P 9250 3950
+AR Path="/5E2CDBE5/5E35773D" Ref="C?"  Part="1" 
+AR Path="/5E353804/5E35773D" Ref="C28"  Part="1" 
+F 0 "C28" H 9365 3996 50  0000 L CNN
+F 1 "1uF, 25V" H 9365 3905 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 9288 3800 50  0001 C CNN
+F 3 "~" H 9250 3950 50  0001 C CNN
+	1    9250 3950
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 5E357743
+P 9250 3650
+AR Path="/5E2CDBE5/5E357743" Ref="C?"  Part="1" 
+AR Path="/5E353804/5E357743" Ref="C27"  Part="1" 
+F 0 "C27" H 9365 3696 50  0000 L CNN
+F 1 "1uF, 25V" H 9365 3605 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 9288 3500 50  0001 C CNN
+F 3 "~" H 9250 3650 50  0001 C CNN
+	1    9250 3650
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 5E357749
+P 9250 4250
+AR Path="/5E357749" Ref="#PWR?"  Part="1" 
+AR Path="/5E2CDBE5/5E357749" Ref="#PWR?"  Part="1" 
+AR Path="/5E353804/5E357749" Ref="#PWR030"  Part="1" 
+F 0 "#PWR030" H 9250 4000 50  0001 C CNN
+F 1 "GND" H 9250 4100 50  0000 C CNN
+F 2 "" H 9250 4250 50  0000 C CNN
+F 3 "" H 9250 4250 50  0000 C CNN
+	1    9250 4250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9250 4250 9250 4100
+Text GLabel 8750 3400 0    60   Input ~ 0
+12V_MTR
+Wire Wire Line
+	8750 3400 8950 3400
+Wire Wire Line
+	9250 3400 9250 3500
+Wire Wire Line
+	8950 4500 8950 3400
+Connection ~ 8950 3400
+Wire Wire Line
+	8950 3400 9250 3400
+Text GLabel 6900 4700 0    60   Input ~ 0
+PWM_AVR
+Wire Wire Line
+	6900 4700 7250 4700
+$Comp
+L Device:R R?
+U 1 1 5E367170
+P 2250 2700
+AR Path="/5B18E870/5E367170" Ref="R?"  Part="1" 
+AR Path="/5E2CDBE5/5E367170" Ref="R?"  Part="1" 
+AR Path="/5E353804/5E367170" Ref="R13"  Part="1" 
+F 0 "R13" V 2330 2700 50  0000 C CNN
+F 1 "10K" V 2150 2700 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 2180 2700 50  0001 C CNN
+F 3 "" H 2250 2700 50  0001 C CNN
+	1    2250 2700
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 5E367176
+P 2700 2050
+AR Path="/5B18E870/5E367176" Ref="R?"  Part="1" 
+AR Path="/5E2CDBE5/5E367176" Ref="R?"  Part="1" 
+AR Path="/5E353804/5E367176" Ref="R14"  Part="1" 
+F 0 "R14" V 2780 2050 50  0000 C CNN
+F 1 "10K" V 2600 2050 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 2630 2050 50  0001 C CNN
+F 3 "" H 2700 2050 50  0001 C CNN
+	1    2700 2050
+	1    0    0    -1  
+$EndComp
+Text GLabel 2000 2700 0    60   Input ~ 0
+12V_DI_0
+Text GLabel 2700 1700 1    60   Input ~ 0
+5V
+Wire Wire Line
+	2000 2700 2100 2700
+Wire Wire Line
+	2700 2400 3300 2400
+Wire Wire Line
+	2700 2200 2700 2400
+Connection ~ 2700 2400
+Text GLabel 3300 2400 2    60   Input ~ 0
+12V_DI_0_AVR
+Text GLabel 5950 2000 0    60   Input ~ 0
+RLY_0
+Text GLabel 6950 1600 0    60   Input ~ 0
+12V_FU
+Text GLabel 5950 3000 0    60   Input ~ 0
+RLY_1
+Wire Wire Line
+	2700 2400 2700 2500
+$Comp
+L power:GND #PWR?
+U 1 1 5E3671FF
+P 6250 3200
+AR Path="/5B18E870/5E3671FF" Ref="#PWR?"  Part="1" 
+AR Path="/5E2CDBE5/5E3671FF" Ref="#PWR?"  Part="1" 
+AR Path="/5E353804/5E3671FF" Ref="#PWR025"  Part="1" 
+F 0 "#PWR025" H 6250 2950 50  0001 C CNN
+F 1 "GND" H 6250 3050 50  0000 C CNN
+F 2 "" H 6250 3200 50  0000 C CNN
+F 3 "" H 6250 3200 50  0000 C CNN
+	1    6250 3200
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 5E367207
+P 2700 3100
+AR Path="/5B18E870/5E367207" Ref="#PWR?"  Part="1" 
+AR Path="/5E2CDBE5/5E367207" Ref="#PWR?"  Part="1" 
+AR Path="/5E353804/5E367207" Ref="#PWR023"  Part="1" 
+F 0 "#PWR023" H 2700 2850 50  0001 C CNN
+F 1 "GND" H 2700 2950 50  0000 C CNN
+F 2 "" H 2700 3100 50  0000 C CNN
+F 3 "" H 2700 3100 50  0000 C CNN
+	1    2700 3100
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GND #PWR?
+U 1 1 5E2C3676
+P 3550 6400
+AR Path="/5E2C3676" Ref="#PWR?"  Part="1" 
+AR Path="/5E2CDBE5/5E2C3676" Ref="#PWR?"  Part="1" 
+AR Path="/5E353804/5E2C3676" Ref="#PWR022"  Part="1" 
+F 0 "#PWR022" H 3550 6150 50  0001 C CNN
+F 1 "GND" H 3550 6250 50  0000 C CNN
+F 2 "" H 3550 6400 50  0000 C CNN
+F 3 "" H 3550 6400 50  0000 C CNN
+	1    3550 6400
+	1    0    0    -1  
+$EndComp
+Text GLabel 3550 4100 1    60   Input ~ 0
+3.3V
+Text GLabel 1500 5750 0    60   Input ~ 0
+TC-
+Text GLabel 1500 5250 0    60   Input ~ 0
+TC+
+Text GLabel 6950 1500 0    60   Input ~ 0
+RLY_C_0
+Text GLabel 7650 2500 2    60   Input ~ 0
+RLY_NO_1
+Text GLabel 7650 1500 2    60   Input ~ 0
+RLY_NO_0
+Text GLabel 6950 2500 0    60   Input ~ 0
+RLY_C_1
+Wire Wire Line
+	2700 2900 2700 3100
+Wire Wire Line
+	2700 1700 2700 1900
+Wire Wire Line
+	8100 5100 8100 5950
+$Comp
+L _GARRETTS_PARTS:OMRON_RELAY_(G6L-1F-DC12) P1
+U 1 1 5E501F7A
+P 7200 1700
+F 0 "P1" H 7300 2125 50  0000 C CNN
+F 1 "OMRON_RELAY_(G6L-1F-DC12)" H 7300 2034 50  0000 C CNN
+F 2 "_GARRETTS_PARTS:OMRON_RELAY_1A_(G6L-1F-DC12)" H 7400 1500 50  0001 C CNN
+F 3 "" H 7200 500 50  0000 C CNN
+	1    7200 1700
+	1    0    0    -1  
+$EndComp
+$Comp
+L Sensor_Temperature:MAX31855KASA U6
+U 1 1 6122E32A
+P 3550 5350
+F 0 "U6" H 3300 5700 50  0000 C CNN
+F 1 "MAX31855KASA" H 3900 5000 50  0000 C CNN
+F 2 "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm" H 4550 5000 50  0001 C CIN
+F 3 "http://datasheets.maximintegrated.com/en/ds/MAX31855.pdf" H 3550 5350 50  0001 C CNN
+	1    3550 5350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3550 4100 3550 4250
+$Comp
+L Device:C C?
+U 1 1 61232AFA
+P 2700 4500
+AR Path="/61232AFA" Ref="C?"  Part="1" 
+AR Path="/5E2CDBE5/61232AFA" Ref="C?"  Part="1" 
+AR Path="/5E353804/61232AFA" Ref="C16"  Part="1" 
+F 0 "C16" H 2725 4600 50  0000 L CNN
+F 1 "0.1uF" H 2725 4400 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 2738 4350 50  0001 C CNN
+F 3 "" H 2700 4500 50  0000 C CNN
+	1    2700 4500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2700 4350 2700 4250
+Wire Wire Line
+	2700 4250 3550 4250
+Connection ~ 3550 4250
+Wire Wire Line
+	3550 4250 3550 4950
+Text GLabel 5300 5150 2    60   Input ~ 0
+SCK
+Text GLabel 5300 5550 2    60   Input ~ 0
+CS
+Text GLabel 3950 5250 2    60   Input ~ 0
+MISO
+$Comp
+L Device:Q_NMOS_GSD Q2
+U 1 1 6123E997
+P 6150 2000
+F 0 "Q2" H 6355 2046 50  0000 L CNN
+F 1 "MOSFET_N_(DMN61D8LQ-13)" H 6355 1955 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 6350 2100 50  0001 C CNN
+F 3 "https://www.digikey.com/en/products/detail/diodes-incorporated/DMN61D8LQ-13/5488598" H 6150 2000 50  0001 C CNN
+	1    6150 2000
+	1    0    0    -1  
+$EndComp
+$Comp
+L _GARRETTS_PARTS:OMRON_RELAY_(G6L-1F-DC12) P2
+U 1 1 5E5037AA
+P 7200 2700
+F 0 "P2" H 7300 3125 50  0000 C CNN
+F 1 "OMRON_RELAY_(G6L-1F-DC12)" H 7300 3034 50  0000 C CNN
+F 2 "_GARRETTS_PARTS:OMRON_RELAY_1A_(G6L-1F-DC12)" H 7400 2500 50  0001 C CNN
+F 3 "" H 7200 1500 50  0000 C CNN
+	1    7200 2700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6250 1800 6250 1700
+Wire Wire Line
+	6250 1700 6950 1700
+$Comp
+L Device:Q_NMOS_GSD Q3
+U 1 1 612454BA
+P 6150 3000
+F 0 "Q3" H 6355 3046 50  0000 L CNN
+F 1 "MOSFET_N_(DMN61D8LQ-13)" H 6355 2955 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 6350 3100 50  0001 C CNN
+F 3 "https://www.digikey.com/en/products/detail/diodes-incorporated/DMN61D8LQ-13/5488598" H 6150 3000 50  0001 C CNN
+	1    6150 3000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6250 2800 6250 2700
+Wire Wire Line
+	6250 2700 6950 2700
+Text GLabel 6950 2600 0    60   Input ~ 0
+12V_FU
+$Comp
+L power:GND #PWR?
+U 1 1 6124AB30
+P 6250 2200
+AR Path="/5B18E870/6124AB30" Ref="#PWR?"  Part="1" 
+AR Path="/5E2CDBE5/6124AB30" Ref="#PWR?"  Part="1" 
+AR Path="/5E353804/6124AB30" Ref="#PWR0102"  Part="1" 
+F 0 "#PWR0102" H 6250 1950 50  0001 C CNN
+F 1 "GND" H 6250 2050 50  0000 C CNN
+F 2 "" H 6250 2200 50  0000 C CNN
+F 3 "" H 6250 2200 50  0000 C CNN
+	1    6250 2200
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:Q_NMOS_GSD Q1
+U 1 1 6124D6E2
+P 2600 2700
+F 0 "Q1" H 2805 2746 50  0000 L CNN
+F 1 "MOSFET_N_(DMN61D8LQ-13)" H 2805 2655 50  0000 L CNN
+F 2 "Package_TO_SOT_SMD:SOT-23" H 2800 2800 50  0001 C CNN
+F 3 "https://www.digikey.com/en/products/detail/diodes-incorporated/DMN61D8LQ-13/5488598" H 2600 2700 50  0001 C CNN
+	1    2600 2700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3550 5750 3550 6350
+$Comp
+L power:GND #PWR?
+U 1 1 61F9906A
+P 2700 4700
+AR Path="/61F9906A" Ref="#PWR?"  Part="1" 
+AR Path="/5E2CDBE5/61F9906A" Ref="#PWR?"  Part="1" 
+AR Path="/5E353804/61F9906A" Ref="#PWR0103"  Part="1" 
+F 0 "#PWR0103" H 2700 4450 50  0001 C CNN
+F 1 "GND" H 2700 4550 50  0000 C CNN
+F 2 "" H 2700 4700 50  0000 C CNN
+F 3 "" H 2700 4700 50  0000 C CNN
+	1    2700 4700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2700 4650 2700 4700
+$Comp
+L Device:C C?
+U 1 1 61F9ACDF
+P 2700 5500
+AR Path="/61F9ACDF" Ref="C?"  Part="1" 
+AR Path="/5E2CDBE5/61F9ACDF" Ref="C?"  Part="1" 
+AR Path="/5E353804/61F9ACDF" Ref="C22"  Part="1" 
+F 0 "C22" H 2725 5600 50  0000 L CNN
+F 1 "0.01uF" H 2725 5400 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 2738 5350 50  0001 C CNN
+F 3 "" H 2700 5500 50  0000 C CNN
+	1    2700 5500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2700 5350 2700 5250
+Connection ~ 2700 5250
+Wire Wire Line
+	2700 5250 3150 5250
+Wire Wire Line
+	3050 5750 3050 5450
+Wire Wire Line
+	3050 5450 3150 5450
+Wire Wire Line
+	2700 5650 2700 5750
+Connection ~ 2700 5750
+Wire Wire Line
+	2700 5750 3050 5750
+$Comp
+L Device:C C?
+U 1 1 61F9FE0C
+P 2700 6050
+AR Path="/61F9FE0C" Ref="C?"  Part="1" 
+AR Path="/5E2CDBE5/61F9FE0C" Ref="C?"  Part="1" 
+AR Path="/5E353804/61F9FE0C" Ref="C23"  Part="1" 
+F 0 "C23" H 2725 6150 50  0000 L CNN
+F 1 "0.01uF" H 2725 5950 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 2738 5900 50  0001 C CNN
+F 3 "" H 2700 6050 50  0000 C CNN
+	1    2700 6050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 61FA01AA
+P 2250 6050
+AR Path="/61FA01AA" Ref="C?"  Part="1" 
+AR Path="/5E2CDBE5/61FA01AA" Ref="C?"  Part="1" 
+AR Path="/5E353804/61FA01AA" Ref="C21"  Part="1" 
+F 0 "C21" H 2275 6150 50  0000 L CNN
+F 1 "0.01uF" H 2275 5950 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0805_2012Metric" H 2288 5900 50  0001 C CNN
+F 3 "" H 2250 6050 50  0000 C CNN
+	1    2250 6050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2700 5750 2700 5900
+Wire Wire Line
+	2250 6200 2250 6350
+Wire Wire Line
+	2250 6350 2700 6350
+Connection ~ 3550 6350
+Wire Wire Line
+	3550 6350 3550 6400
+Wire Wire Line
+	2700 6200 2700 6350
+Connection ~ 2700 6350
+Wire Wire Line
+	2700 6350 3550 6350
+$Comp
+L Device:Ferrite_Bead FB?
+U 1 1 61FA989D
+P 1900 5250
+AR Path="/61FA989D" Ref="FB?"  Part="1" 
+AR Path="/5E353804/61FA989D" Ref="FB2"  Part="1" 
+F 0 "FB2" V 1626 5250 50  0000 C CNN
+F 1 "470" V 1717 5250 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 1830 5250 50  0001 C CNN
+F 3 "~" H 1900 5250 50  0001 C CNN
+	1    1900 5250
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:Ferrite_Bead FB?
+U 1 1 61FADC53
+P 1900 5750
+AR Path="/61FADC53" Ref="FB?"  Part="1" 
+AR Path="/5E353804/61FADC53" Ref="FB3"  Part="1" 
+F 0 "FB3" V 1626 5750 50  0000 C CNN
+F 1 "470" V 1717 5750 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 1830 5750 50  0001 C CNN
+F 3 "~" H 1900 5750 50  0001 C CNN
+	1    1900 5750
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	1500 5250 1750 5250
+Wire Wire Line
+	2050 5250 2250 5250
+Connection ~ 2250 5250
+Wire Wire Line
+	2250 5250 2700 5250
+Wire Wire Line
+	1500 5750 1750 5750
+Wire Wire Line
+	2250 5250 2250 5900
+Wire Wire Line
+	2050 5750 2700 5750
+$Comp
+L Device:D D3
+U 1 1 61FB4B43
+P 5000 5550
+F 0 "D3" H 5000 5333 50  0000 C CNN
+F 1 "1N4148" H 5000 5424 50  0000 C CNN
+F 2 "Diode_SMD:D_SOD-323" H 5000 5550 50  0001 C CNN
+F 3 "~" H 5000 5550 50  0001 C CNN
+	1    5000 5550
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:D D2
+U 1 1 61FB6DA5
+P 5000 5150
+F 0 "D2" H 5000 4933 50  0000 C CNN
+F 1 "1N4148" H 5000 5024 50  0000 C CNN
+F 2 "Diode_SMD:D_SOD-323" H 5000 5150 50  0001 C CNN
+F 3 "~" H 5000 5150 50  0001 C CNN
+	1    5000 5150
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	3950 5150 4500 5150
+Wire Wire Line
+	5150 5150 5300 5150
+Wire Wire Line
+	5150 5550 5300 5550
+$Comp
+L Device:R R?
+U 1 1 61FBD236
+P 4500 4800
+AR Path="/5E2CDBE5/61FBD236" Ref="R?"  Part="1" 
+AR Path="/5E353804/61FBD236" Ref="R1"  Part="1" 
+F 0 "R1" V 4600 4800 50  0000 C CNN
+F 1 "10K, 0.1W" V 4400 4800 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 4430 4800 50  0001 C CNN
+F 3 "~" H 4500 4800 50  0001 C CNN
+	1    4500 4800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3950 5450 4500 5450
+Wire Wire Line
+	4500 5450 4500 5550
+Wire Wire Line
+	4500 5550 4850 5550
+$Comp
+L Device:R R?
+U 1 1 61FBEF1D
+P 4500 5850
+AR Path="/5E2CDBE5/61FBEF1D" Ref="R?"  Part="1" 
+AR Path="/5E353804/61FBEF1D" Ref="R2"  Part="1" 
+F 0 "R2" V 4600 5850 50  0000 C CNN
+F 1 "10K, 0.1W" V 4400 5850 50  0000 C CNN
+F 2 "Resistor_SMD:R_0805_2012Metric" V 4430 5850 50  0001 C CNN
+F 3 "~" H 4500 5850 50  0001 C CNN
+	1    4500 5850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4500 5550 4500 5700
+Connection ~ 4500 5550
+Wire Wire Line
+	4500 4950 4500 5150
+Connection ~ 4500 5150
+Wire Wire Line
+	4500 5150 4850 5150
+Wire Wire Line
+	3550 4250 4500 4250
+Wire Wire Line
+	4500 4250 4500 4650
+Text GLabel 4500 6200 3    60   Input ~ 0
+3.3V
+Wire Wire Line
+	4500 6000 4500 6200
+$EndSCHEMATC

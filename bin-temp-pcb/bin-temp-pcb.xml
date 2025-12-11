@@ -1,0 +1,1399 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="D">
+  <design>
+    <source>C:/Users/gtetil/Documents/Projects/dio-module-pcb/dio-module-pcb.sch</source>
+    <date>6/8/2018 12:59:09 PM</date>
+    <tool>Eeschema 4.0.6</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>dio-module-pcb.sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/CAN/" tstamps="/5AAF0363/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>CAN.sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/DIGITAL_IO/" tstamps="/5B18E870/">
+      <title_block>
+        <title/>
+        <company/>
+        <rev/>
+        <date/>
+        <source>DIGITAL_IO.sch</source>
+        <comment number="1" value=""/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="R5">
+      <value>1M</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>580F69B3</tstamp>
+    </comp>
+    <comp ref="D1">
+      <value>D_Schottky</value>
+      <footprint>dio-module-pcb:DO-214AB</footprint>
+      <libsource lib="device" part="D_Schottky"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>580F75E6</tstamp>
+    </comp>
+    <comp ref="C1">
+      <value>0.1uF</value>
+      <footprint>Capacitors_SMD:C_0805</footprint>
+      <libsource lib="device" part="C"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>58106D06</tstamp>
+    </comp>
+    <comp ref="R6">
+      <value>1K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>581083D1</tstamp>
+    </comp>
+    <comp ref="F1">
+      <value>Polyfuse</value>
+      <footprint>Resistors_SMD:R_1812</footprint>
+      <libsource lib="device" part="Polyfuse"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>59973366</tstamp>
+    </comp>
+    <comp ref="C2">
+      <value>0.1uF</value>
+      <footprint>Capacitors_SMD:C_0805</footprint>
+      <libsource lib="device" part="C"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>59976719</tstamp>
+    </comp>
+    <comp ref="U2">
+      <value>ATMEGA328P-AU</value>
+      <footprint>Housings_QFP:TQFP-32_7x7mm_Pitch0.8mm</footprint>
+      <libsource lib="atmel" part="ATMEGA328P-AU"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5AAEA645</tstamp>
+    </comp>
+    <comp ref="U1">
+      <value>LM3480-5.0</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="regul" part="LM3480-5.0"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5AAEBFC6</tstamp>
+    </comp>
+    <comp ref="C3">
+      <value>47uF</value>
+      <footprint>Capacitors_SMD:CP_Elec_6.3x5.3</footprint>
+      <libsource lib="device" part="CP"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5AAEC32A</tstamp>
+    </comp>
+    <comp ref="C4">
+      <value>47uF</value>
+      <footprint>Capacitors_SMD:CP_Elec_6.3x5.3</footprint>
+      <libsource lib="device" part="CP"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5AAEC4D6</tstamp>
+    </comp>
+    <comp ref="C5">
+      <value>0.1uF</value>
+      <footprint>Capacitors_SMD:C_0805</footprint>
+      <libsource lib="device" part="C"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5AAEC76F</tstamp>
+    </comp>
+    <comp ref="ICSP_1">
+      <value>CONN_02X03</value>
+      <footprint>Pin_Headers:Pin_Header_Straight_2x03_Pitch2.54mm_SMD</footprint>
+      <libsource lib="conn" part="CONN_02X03"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5AAED049</tstamp>
+    </comp>
+    <comp ref="SERIAL_1">
+      <value>CONN_01X04</value>
+      <footprint>Pin_Headers:Pin_Header_Straight_1x04_Pitch2.54mm_SMD_Pin1Right</footprint>
+      <libsource lib="conn" part="CONN_01X04"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5AAEDF74</tstamp>
+    </comp>
+    <comp ref="X1">
+      <value>Crystal</value>
+      <footprint>Crystals:Crystal_SMD_HC49-SD</footprint>
+      <libsource lib="device" part="Crystal"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5AAEE961</tstamp>
+    </comp>
+    <comp ref="C7">
+      <value>22pF</value>
+      <footprint>Capacitors_SMD:C_0805</footprint>
+      <libsource lib="device" part="C"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5AAEF0C9</tstamp>
+    </comp>
+    <comp ref="C8">
+      <value>22pF</value>
+      <footprint>Capacitors_SMD:C_0805</footprint>
+      <libsource lib="device" part="C"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5AAEF279</tstamp>
+    </comp>
+    <comp ref="CAN_ADDR_1">
+      <value>DIP_SW_3</value>
+      <footprint>Buttons_Switches_SMD:SW_DIP_x3_W8.61mm_Slide_LowProfile</footprint>
+      <libsource lib="dio-module-pcb-cache" part="DIP_SW_3"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5AB0433E</tstamp>
+    </comp>
+    <comp ref="C6">
+      <value>0.1uF</value>
+      <footprint>Capacitors_SMD:C_0805</footprint>
+      <libsource lib="device" part="C"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5ABBE8B1</tstamp>
+    </comp>
+    <comp ref="CONN_1">
+      <value>DEUTSCH_CONN_(DTM13-12PA-12PB-R008)</value>
+      <footprint>dio-module-pcb:DEUTSCH_CONN_(DTM13-12PA-12PB-R008)</footprint>
+      <libsource lib="dio-module-pcb-cache" part="DEUTSCH_CONN_(DTM13-12PA-12PB-R008)"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5B1820CF</tstamp>
+    </comp>
+    <comp ref="Q1">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>57C4C7CE</tstamp>
+    </comp>
+    <comp ref="R1">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5B18945E</tstamp>
+    </comp>
+    <comp ref="R3">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5B18B1B3</tstamp>
+    </comp>
+    <comp ref="R4">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamp>5B18D7C0</tstamp>
+    </comp>
+    <comp ref="U4">
+      <value>MCP2551-I/SN</value>
+      <footprint>Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm</footprint>
+      <libsource lib="interface" part="MCP2551-I/SN"/>
+      <sheetpath names="/CAN/" tstamps="/5AAF0363/"/>
+      <tstamp>5AAF044B</tstamp>
+    </comp>
+    <comp ref="X2">
+      <value>Crystal</value>
+      <footprint>Crystals:Crystal_SMD_HC49-SD</footprint>
+      <libsource lib="device" part="Crystal"/>
+      <sheetpath names="/CAN/" tstamps="/5AAF0363/"/>
+      <tstamp>5AAF95D5</tstamp>
+    </comp>
+    <comp ref="C9">
+      <value>22pF</value>
+      <footprint>Capacitors_SMD:C_0805</footprint>
+      <libsource lib="device" part="C"/>
+      <sheetpath names="/CAN/" tstamps="/5AAF0363/"/>
+      <tstamp>5AAF95DC</tstamp>
+    </comp>
+    <comp ref="C10">
+      <value>22pF</value>
+      <footprint>Capacitors_SMD:C_0805</footprint>
+      <libsource lib="device" part="C"/>
+      <sheetpath names="/CAN/" tstamps="/5AAF0363/"/>
+      <tstamp>5AAF95E3</tstamp>
+    </comp>
+    <comp ref="C12">
+      <value>0.1uF</value>
+      <footprint>Capacitors_SMD:C_0805</footprint>
+      <libsource lib="device" part="C"/>
+      <sheetpath names="/CAN/" tstamps="/5AAF0363/"/>
+      <tstamp>5AAF9924</tstamp>
+    </comp>
+    <comp ref="C11">
+      <value>0.1uF</value>
+      <footprint>Capacitors_SMD:C_0805</footprint>
+      <libsource lib="device" part="C"/>
+      <sheetpath names="/CAN/" tstamps="/5AAF0363/"/>
+      <tstamp>5AAF9A45</tstamp>
+    </comp>
+    <comp ref="R7">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/CAN/" tstamps="/5AAF0363/"/>
+      <tstamp>5AAF9B70</tstamp>
+    </comp>
+    <comp ref="R8">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/CAN/" tstamps="/5AAF0363/"/>
+      <tstamp>5AAF9E45</tstamp>
+    </comp>
+    <comp ref="U3">
+      <value>MCP2515T-I/SO</value>
+      <footprint>Housings_SOIC:SOIC-18W_7.5x11.6mm_Pitch1.27mm</footprint>
+      <libsource lib="dio-module-pcb-cache" part="MCP2515T-I/SO"/>
+      <sheetpath names="/CAN/" tstamps="/5AAF0363/"/>
+      <tstamp>5AAFA717</tstamp>
+    </comp>
+    <comp ref="CAN_TERM_1">
+      <value>CONN_01X02</value>
+      <footprint>Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm_SMD_Pin1Right</footprint>
+      <libsource lib="conn" part="CONN_01X02"/>
+      <sheetpath names="/CAN/" tstamps="/5AAF0363/"/>
+      <tstamp>5AAFAC92</tstamp>
+    </comp>
+    <comp ref="R9">
+      <value>120R</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/CAN/" tstamps="/5AAF0363/"/>
+      <tstamp>5AAFB21D</tstamp>
+    </comp>
+    <comp ref="Q2">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18EB51</tstamp>
+    </comp>
+    <comp ref="R10">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18EB58</tstamp>
+    </comp>
+    <comp ref="R16">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18EB5F</tstamp>
+    </comp>
+    <comp ref="Q3">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18F5D2</tstamp>
+    </comp>
+    <comp ref="R11">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18F5D8</tstamp>
+    </comp>
+    <comp ref="R17">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18F5DE</tstamp>
+    </comp>
+    <comp ref="Q4">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18F830</tstamp>
+    </comp>
+    <comp ref="R12">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18F836</tstamp>
+    </comp>
+    <comp ref="R18">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18F83C</tstamp>
+    </comp>
+    <comp ref="Q5">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18F84A</tstamp>
+    </comp>
+    <comp ref="R13">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18F850</tstamp>
+    </comp>
+    <comp ref="R19">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18F856</tstamp>
+    </comp>
+    <comp ref="Q6">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18FA10</tstamp>
+    </comp>
+    <comp ref="R14">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18FA16</tstamp>
+    </comp>
+    <comp ref="R20">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18FA1C</tstamp>
+    </comp>
+    <comp ref="Q7">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18FA2A</tstamp>
+    </comp>
+    <comp ref="R15">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18FA30</tstamp>
+    </comp>
+    <comp ref="R21">
+      <value>10K</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B18FA36</tstamp>
+    </comp>
+    <comp ref="P1">
+      <value>RELAY_(JSM1A-12V-4)</value>
+      <footprint>dio-module-pcb:RELAY_(JSM1A-12V-4)</footprint>
+      <libsource lib="dio-module-pcb-cache" part="RELAY_(JSM1A-12V-4)"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B190BD0</tstamp>
+    </comp>
+    <comp ref="Q8">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B190CEF</tstamp>
+    </comp>
+    <comp ref="R22">
+      <value>680</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B191135</tstamp>
+    </comp>
+    <comp ref="D3">
+      <value>D</value>
+      <footprint>Diodes_SMD:D_SOD-123</footprint>
+      <libsource lib="device" part="D"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B1919EB</tstamp>
+    </comp>
+    <comp ref="P2">
+      <value>RELAY_(JSM1A-12V-4)</value>
+      <footprint>dio-module-pcb:RELAY_(JSM1A-12V-4)</footprint>
+      <libsource lib="dio-module-pcb-cache" part="RELAY_(JSM1A-12V-4)"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B1926A7</tstamp>
+    </comp>
+    <comp ref="Q9">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B1926AD</tstamp>
+    </comp>
+    <comp ref="R23">
+      <value>680</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B1926B3</tstamp>
+    </comp>
+    <comp ref="D4">
+      <value>D</value>
+      <footprint>Diodes_SMD:D_SOD-123</footprint>
+      <libsource lib="device" part="D"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B1926BB</tstamp>
+    </comp>
+    <comp ref="P3">
+      <value>RELAY_(JSM1A-12V-4)</value>
+      <footprint>dio-module-pcb:RELAY_(JSM1A-12V-4)</footprint>
+      <libsource lib="dio-module-pcb-cache" part="RELAY_(JSM1A-12V-4)"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192860</tstamp>
+    </comp>
+    <comp ref="Q10">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192866</tstamp>
+    </comp>
+    <comp ref="R24">
+      <value>680</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B19286C</tstamp>
+    </comp>
+    <comp ref="D5">
+      <value>D</value>
+      <footprint>Diodes_SMD:D_SOD-123</footprint>
+      <libsource lib="device" part="D"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192874</tstamp>
+    </comp>
+    <comp ref="P4">
+      <value>RELAY_(JSM1A-12V-4)</value>
+      <footprint>dio-module-pcb:RELAY_(JSM1A-12V-4)</footprint>
+      <libsource lib="dio-module-pcb-cache" part="RELAY_(JSM1A-12V-4)"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192887</tstamp>
+    </comp>
+    <comp ref="Q11">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B19288D</tstamp>
+    </comp>
+    <comp ref="R25">
+      <value>680</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192893</tstamp>
+    </comp>
+    <comp ref="D6">
+      <value>D</value>
+      <footprint>Diodes_SMD:D_SOD-123</footprint>
+      <libsource lib="device" part="D"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B19289B</tstamp>
+    </comp>
+    <comp ref="P5">
+      <value>RELAY_(JSM1A-12V-4)</value>
+      <footprint>dio-module-pcb:RELAY_(JSM1A-12V-4)</footprint>
+      <libsource lib="dio-module-pcb-cache" part="RELAY_(JSM1A-12V-4)"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192C96</tstamp>
+    </comp>
+    <comp ref="Q12">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192C9C</tstamp>
+    </comp>
+    <comp ref="R26">
+      <value>680</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192CA2</tstamp>
+    </comp>
+    <comp ref="D7">
+      <value>D</value>
+      <footprint>Diodes_SMD:D_SOD-123</footprint>
+      <libsource lib="device" part="D"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192CAA</tstamp>
+    </comp>
+    <comp ref="P6">
+      <value>RELAY_(JSM1A-12V-4)</value>
+      <footprint>dio-module-pcb:RELAY_(JSM1A-12V-4)</footprint>
+      <libsource lib="dio-module-pcb-cache" part="RELAY_(JSM1A-12V-4)"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192CBD</tstamp>
+    </comp>
+    <comp ref="Q13">
+      <value>MMBT2222</value>
+      <footprint>TO_SOT_Packages_SMD:SOT-23</footprint>
+      <libsource lib="device" part="Q_NPN_BEC"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192CC3</tstamp>
+    </comp>
+    <comp ref="R27">
+      <value>680</value>
+      <footprint>Resistors_SMD:R_0805</footprint>
+      <libsource lib="device" part="R"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192CC9</tstamp>
+    </comp>
+    <comp ref="D8">
+      <value>D</value>
+      <footprint>Diodes_SMD:D_SOD-123</footprint>
+      <libsource lib="device" part="D"/>
+      <sheetpath names="/DIGITAL_IO/" tstamps="/5B18E870/"/>
+      <tstamp>5B192CD1</tstamp>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="atmel" part="ATMEGA168A-AU">
+      <aliases>
+        <alias>ATMEGA48A-AU</alias>
+        <alias>ATMEGA48PA-AU</alias>
+        <alias>ATMEGA88A-AU</alias>
+        <alias>ATMEGA88PA-AU</alias>
+        <alias>ATMEGA168PA-AU</alias>
+        <alias>ATMEGA328-AU</alias>
+        <alias>ATMEGA328P-AU</alias>
+      </aliases>
+      <description>TQFP32, 16k Flash, 1kB SRAM, 512B EEPROM</description>
+      <docs>http://www.atmel.com/images/atmel-8271-8-bit-avr-microcontroller-atmega48a-48pa-88a-88pa-168a-168pa-328-328p_datasheet.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">ATMEGA168A-AU</field>
+        <field name="Footprint">TQFP32</field>
+      </fields>
+      <pins>
+        <pin num="1" name="(PCINT19/OC2B/INT1)PD3" type="BiDi"/>
+        <pin num="2" name="(PCINT20/XCK/T0)PD4" type="BiDi"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="VCC" type="power_in"/>
+        <pin num="5" name="GND" type="power_in"/>
+        <pin num="6" name="VCC" type="power_in"/>
+        <pin num="7" name="(PCINT6/XTAL1/TOSC1)PB6" type="BiDi"/>
+        <pin num="8" name="(PCINT7/XTAL2/TOSC2)PB7" type="BiDi"/>
+        <pin num="9" name="(PCINT21/OC0B/T1)PD5" type="BiDi"/>
+        <pin num="10" name="(PCINT22/OC0A/AIN0)PD6" type="BiDi"/>
+        <pin num="11" name="(PCINT23/AIN1)PD7" type="BiDi"/>
+        <pin num="12" name="(PCINT0/CLKO/ICP1)PB0" type="BiDi"/>
+        <pin num="13" name="(PCINT1/OC1A)PB1" type="BiDi"/>
+        <pin num="14" name="(PCINT2/OC1B/~SS~)PB2" type="BiDi"/>
+        <pin num="15" name="(PCINT3/OC2A/MOSI)PB3" type="BiDi"/>
+        <pin num="16" name="(PCINT4/MISO)PB4" type="BiDi"/>
+        <pin num="17" name="(PCINT5/SCK)PB5" type="BiDi"/>
+        <pin num="18" name="AVCC" type="power_in"/>
+        <pin num="19" name="ADC6" type="input"/>
+        <pin num="20" name="AREF" type="BiDi"/>
+        <pin num="21" name="GND" type="power_in"/>
+        <pin num="22" name="ADC7" type="input"/>
+        <pin num="23" name="(PCINT8/ADC0)PC0" type="BiDi"/>
+        <pin num="24" name="(PCINT9/ADC1)PC1" type="BiDi"/>
+        <pin num="25" name="(PCINT10/ADC2)PC2" type="BiDi"/>
+        <pin num="26" name="(PCINT11/ADC3)PC3" type="BiDi"/>
+        <pin num="27" name="(PCINT12/SDA/ADC4)PC4" type="BiDi"/>
+        <pin num="28" name="(PCINT13/SCL/ADC5)PC5" type="BiDi"/>
+        <pin num="29" name="(PCINT14/~RESET~)PC6" type="BiDi"/>
+        <pin num="30" name="(PCINT16/RXD)PD0" type="BiDi"/>
+        <pin num="31" name="(PCINT17/TXD)PD1" type="BiDi"/>
+        <pin num="32" name="(PCINT18/INT0)PD2" type="BiDi"/>
+      </pins>
+    </libpart>
+    <libpart lib="device" part="C">
+      <description>Unpolarized capacitor</description>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="conn" part="CONN_01X02">
+      <description>Connector, single row, 01x02, pin header</description>
+      <footprints>
+        <fp>Pin_Header_Straight_1X*</fp>
+        <fp>Pin_Header_Angled_1X*</fp>
+        <fp>Socket_Strip_Straight_1X*</fp>
+        <fp>Socket_Strip_Angled_1X*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_01X02</field>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="conn" part="CONN_01X04">
+      <description>Connector, single row, 01x04, pin header</description>
+      <footprints>
+        <fp>Pin_Header_Straight_1X*</fp>
+        <fp>Pin_Header_Angled_1X*</fp>
+        <fp>Socket_Strip_Straight_1X*</fp>
+        <fp>Socket_Strip_Angled_1X*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_01X04</field>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="conn" part="CONN_02X03">
+      <description>Connector, double row, 02x03, pin header</description>
+      <footprints>
+        <fp>Pin_Header_Straight_2X*</fp>
+        <fp>Pin_Header_Angled_2X*</fp>
+        <fp>Socket_Strip_Straight_2X*</fp>
+        <fp>Socket_Strip_Angled_2X*</fp>
+        <fp>IDC_Header_Straight_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">CONN_02X03</field>
+      </fields>
+      <pins>
+        <pin num="1" name="P1" type="passive"/>
+        <pin num="2" name="P2" type="passive"/>
+        <pin num="3" name="P3" type="passive"/>
+        <pin num="4" name="P4" type="passive"/>
+        <pin num="5" name="P5" type="passive"/>
+        <pin num="6" name="P6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="device" part="CP">
+      <description>Polarised capacitor</description>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">CP</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="device" part="Crystal">
+      <description>Two pin crystal</description>
+      <footprints>
+        <fp>Crystal*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Y</field>
+        <field name="Value">Crystal</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="device" part="D">
+      <description>Diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*SingleDiode</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="dio-module-pcb-cache" part="DEUTSCH_CONN_(DTM13-12PA-12PB-R008)">
+      <footprints>
+        <fp>Pin_Header_Straight_2X03</fp>
+        <fp>Pin_Header_Angled_2X03</fp>
+        <fp>Socket_Strip_Straight_2X03</fp>
+        <fp>Socket_Strip_Angled_2X03</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">P</field>
+        <field name="Value">DEUTSCH_CONN_(DTM13-12PA-12PB-R008)</field>
+      </fields>
+      <pins>
+        <pin num="A1" name="A1" type="passive"/>
+        <pin num="A2" name="A2" type="passive"/>
+        <pin num="A3" name="A3" type="passive"/>
+        <pin num="A4" name="A4" type="passive"/>
+        <pin num="A5" name="A5" type="passive"/>
+        <pin num="A6" name="A6" type="passive"/>
+        <pin num="A7" name="A7" type="passive"/>
+        <pin num="A8" name="A8" type="passive"/>
+        <pin num="A9" name="A9" type="passive"/>
+        <pin num="A10" name="A10" type="passive"/>
+        <pin num="A11" name="A11" type="passive"/>
+        <pin num="A12" name="A12" type="passive"/>
+        <pin num="B1" name="B1" type="passive"/>
+        <pin num="B2" name="B2" type="passive"/>
+        <pin num="B3" name="B3" type="passive"/>
+        <pin num="B4" name="B4" type="passive"/>
+        <pin num="B5" name="B5" type="passive"/>
+        <pin num="B6" name="B6" type="passive"/>
+        <pin num="B7" name="B7" type="passive"/>
+        <pin num="B8" name="B8" type="passive"/>
+        <pin num="B9" name="B9" type="passive"/>
+        <pin num="B10" name="B10" type="passive"/>
+        <pin num="B11" name="B11" type="passive"/>
+        <pin num="B12" name="B12" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="dio-module-pcb-cache" part="DIP_SW_3">
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">DIP_SW_3</field>
+      </fields>
+      <pins>
+        <pin num="1" name="IN_1" type="BiDi"/>
+        <pin num="2" name="IN_2" type="BiDi"/>
+        <pin num="3" name="IN_3" type="BiDi"/>
+        <pin num="4" name="OUT_3" type="BiDi"/>
+        <pin num="5" name="OUT_2" type="BiDi"/>
+        <pin num="6" name="OUT_1" type="BiDi"/>
+      </pins>
+    </libpart>
+    <libpart lib="device" part="D_Schottky">
+      <description>Schottky diode</description>
+      <footprints>
+        <fp>TO-???*</fp>
+        <fp>*SingleDiode</fp>
+        <fp>*_Diode_*</fp>
+        <fp>*SingleDiode*</fp>
+        <fp>D_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">D_Schottky</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="regul" part="LM3480-3.3">
+      <aliases>
+        <alias>LM3480-5.0</alias>
+        <alias>LM3480-12</alias>
+        <alias>LM3480-15</alias>
+      </aliases>
+      <description>100mA, Quasi Low Dropout Voltage Regulator, 3.3V positive fixed output, SOT-23 package</description>
+      <docs>http://www.ti.com/lit/ds/symlink/lm3480.pdf</docs>
+      <footprints>
+        <fp>SOT-23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM3480-3.3</field>
+        <field name="Footprint">TO_SOT_Packages_SMD:SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VOUT" type="power_out"/>
+        <pin num="2" name="VIN" type="power_in"/>
+        <pin num="3" name="GND" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="dio-module-pcb-cache" part="MCP2515T-I/SO">
+      <description>Stand-Alone CAN Controller with SPI Interface, SOIC-18, Extended temperature range</description>
+      <docs>http://ww1.microchip.com/downloads/en/DeviceDoc/21801e.pdf</docs>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MCP2515T-I/SO</field>
+      </fields>
+      <pins>
+        <pin num="1" name="TXCAN" type="output"/>
+        <pin num="2" name="RXCAN" type="input"/>
+        <pin num="3" name="CLKOUT/SOF" type="output"/>
+        <pin num="4" name="~TX0RTS" type="input"/>
+        <pin num="5" name="~TX1RTS" type="input"/>
+        <pin num="6" name="~TX2RTS" type="input"/>
+        <pin num="7" name="OSC2" type="output"/>
+        <pin num="8" name="OSC1" type="input"/>
+        <pin num="9" name="VSS" type="power_in"/>
+        <pin num="10" name="~RX1BF" type="output"/>
+        <pin num="11" name="~RX0BF" type="output"/>
+        <pin num="12" name="~INT" type="output"/>
+        <pin num="13" name="SCK" type="input"/>
+        <pin num="14" name="SI" type="input"/>
+        <pin num="15" name="SO" type="output"/>
+        <pin num="16" name="~CS" type="input"/>
+        <pin num="17" name="~RESET" type="input"/>
+        <pin num="18" name="VDD" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="interface" part="MCP2551-I/SN">
+      <description>High-Speed CAN Transceiver, 1Mbps, 5V supply, SOIC8 package</description>
+      <docs>http://ww1.microchip.com/downloads/en/devicedoc/21667d.pdf</docs>
+      <footprints>
+        <fp>SOIC*Pitch1.27mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">MCP2551-I/SN</field>
+        <field name="Footprint">Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm</field>
+      </fields>
+      <pins>
+        <pin num="1" name="TXD" type="input"/>
+        <pin num="2" name="VSS" type="power_in"/>
+        <pin num="3" name="VDD" type="power_in"/>
+        <pin num="4" name="RXD" type="output"/>
+        <pin num="5" name="Vref" type="power_out"/>
+        <pin num="6" name="CANL" type="BiDi"/>
+        <pin num="7" name="CANH" type="BiDi"/>
+        <pin num="8" name="Rs" type="input"/>
+      </pins>
+    </libpart>
+    <libpart lib="device" part="Polyfuse">
+      <description>resettable fuse, polymeric positive temperature coefficient (PPTC)</description>
+      <footprints>
+        <fp>*polyfuse*</fp>
+        <fp>*PTC*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Polyfuse</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="device" part="Q_NPN_BEC">
+      <description>Transistor NPN (general)</description>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">Q_NPN_BEC</field>
+      </fields>
+      <pins>
+        <pin num="1" name="B" type="input"/>
+        <pin num="2" name="E" type="passive"/>
+        <pin num="3" name="C" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="device" part="R">
+      <description>Resistor</description>
+      <footprints>
+        <fp>R_*</fp>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+      </fields>
+      <pins>
+        <pin num="1" name="~" type="passive"/>
+        <pin num="2" name="~" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="dio-module-pcb-cache" part="RELAY_(JSM1A-12V-4)">
+      <footprints>
+        <fp>Pin_Header_Straight_2X03</fp>
+        <fp>Pin_Header_Angled_2X03</fp>
+        <fp>Socket_Strip_Straight_2X03</fp>
+        <fp>Socket_Strip_Angled_2X03</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">P</field>
+        <field name="Value">RELAY_(JSM1A-12V-4)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="POLE" type="passive"/>
+        <pin num="2" name="COIL+" type="passive"/>
+        <pin num="3" name="NO" type="passive"/>
+        <pin num="5" name="COIL-" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="device">
+      <uri>C:\Program Files\KiCad\share\kicad\library\device.lib</uri>
+    </library>
+    <library logical="conn">
+      <uri>C:\Program Files\KiCad\share\kicad\library\conn.lib</uri>
+    </library>
+    <library logical="regul">
+      <uri>C:\Program Files\KiCad\share\kicad\library\regul.lib</uri>
+    </library>
+    <library logical="interface">
+      <uri>C:\Program Files\KiCad\share\kicad\library\interface.lib</uri>
+    </library>
+    <library logical="atmel">
+      <uri>C:\Program Files\KiCad\share\kicad\library\atmel.lib</uri>
+    </library>
+    <library logical="dio-module-pcb-cache">
+      <uri>C:\Users\gtetil\Documents\Projects\dio-module-pcb\dio-module-pcb-cache.lib</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="RLY0">
+      <node ref="CONN_1" pin="A7"/>
+      <node ref="P1" pin="3"/>
+    </net>
+    <net code="2" name="RLY4">
+      <node ref="P5" pin="3"/>
+      <node ref="CONN_1" pin="A11"/>
+    </net>
+    <net code="3" name="RLY3">
+      <node ref="CONN_1" pin="A10"/>
+      <node ref="P4" pin="3"/>
+    </net>
+    <net code="4" name="RLY2">
+      <node ref="P3" pin="3"/>
+      <node ref="CONN_1" pin="A9"/>
+    </net>
+    <net code="5" name="CAN_LO">
+      <node ref="R9" pin="1"/>
+      <node ref="U4" pin="6"/>
+      <node ref="CONN_1" pin="B8"/>
+    </net>
+    <net code="6" name="RLY1">
+      <node ref="CONN_1" pin="A8"/>
+      <node ref="P2" pin="3"/>
+    </net>
+    <net code="7" name="CAN_HI">
+      <node ref="CAN_TERM_1" pin="1"/>
+      <node ref="CONN_1" pin="B7"/>
+      <node ref="U4" pin="7"/>
+    </net>
+    <net code="8" name="RLY5">
+      <node ref="P6" pin="3"/>
+      <node ref="CONN_1" pin="A12"/>
+    </net>
+    <net code="9" name="DI5">
+      <node ref="R15" pin="2"/>
+      <node ref="CONN_1" pin="A6"/>
+    </net>
+    <net code="10" name="DI4">
+      <node ref="R14" pin="2"/>
+      <node ref="CONN_1" pin="A5"/>
+    </net>
+    <net code="11" name="DI3">
+      <node ref="CONN_1" pin="A4"/>
+      <node ref="R13" pin="2"/>
+    </net>
+    <net code="12" name="DI2">
+      <node ref="R12" pin="2"/>
+      <node ref="CONN_1" pin="A3"/>
+    </net>
+    <net code="13" name="Net-(Q1-Pad1)">
+      <node ref="R1" pin="1"/>
+      <node ref="Q1" pin="1"/>
+    </net>
+    <net code="14" name="ADDR_1">
+      <node ref="R4" pin="1"/>
+      <node ref="U2" pin="22"/>
+      <node ref="CAN_ADDR_1" pin="2"/>
+    </net>
+    <net code="15" name="RXD">
+      <node ref="U2" pin="30"/>
+      <node ref="CAN_ADDR_1" pin="3"/>
+      <node ref="SERIAL_1" pin="2"/>
+    </net>
+    <net code="16" name="ADDR_0">
+      <node ref="U2" pin="11"/>
+      <node ref="CAN_ADDR_1" pin="1"/>
+    </net>
+    <net code="17" name="DI1">
+      <node ref="R11" pin="2"/>
+      <node ref="CONN_1" pin="A2"/>
+    </net>
+    <net code="18" name="DI0">
+      <node ref="R10" pin="2"/>
+      <node ref="CONN_1" pin="A1"/>
+    </net>
+    <net code="19" name="Net-(C6-Pad1)">
+      <node ref="U2" pin="20"/>
+      <node ref="C6" pin="1"/>
+    </net>
+    <net code="20" name="V_BATT_FU">
+      <node ref="D4" pin="1"/>
+      <node ref="C3" pin="1"/>
+      <node ref="D3" pin="1"/>
+      <node ref="U1" pin="2"/>
+      <node ref="D8" pin="1"/>
+      <node ref="P1" pin="2"/>
+      <node ref="P5" pin="2"/>
+      <node ref="P6" pin="2"/>
+      <node ref="D7" pin="1"/>
+      <node ref="P4" pin="2"/>
+      <node ref="D5" pin="1"/>
+      <node ref="D6" pin="1"/>
+      <node ref="P3" pin="2"/>
+      <node ref="F1" pin="1"/>
+      <node ref="P2" pin="2"/>
+    </net>
+    <net code="21" name="GND">
+      <node ref="C7" pin="1"/>
+      <node ref="Q12" pin="2"/>
+      <node ref="C8" pin="1"/>
+      <node ref="ICSP_1" pin="6"/>
+      <node ref="U3" pin="9"/>
+      <node ref="C11" pin="1"/>
+      <node ref="Q9" pin="2"/>
+      <node ref="Q11" pin="2"/>
+      <node ref="R8" pin="1"/>
+      <node ref="U4" pin="2"/>
+      <node ref="C9" pin="2"/>
+      <node ref="C10" pin="2"/>
+      <node ref="C12" pin="1"/>
+      <node ref="SERIAL_1" pin="4"/>
+      <node ref="C3" pin="2"/>
+      <node ref="U1" pin="3"/>
+      <node ref="Q10" pin="2"/>
+      <node ref="C4" pin="2"/>
+      <node ref="C5" pin="2"/>
+      <node ref="CAN_ADDR_1" pin="4"/>
+      <node ref="CAN_ADDR_1" pin="5"/>
+      <node ref="CAN_ADDR_1" pin="6"/>
+      <node ref="Q7" pin="2"/>
+      <node ref="Q8" pin="2"/>
+      <node ref="CONN_1" pin="B12"/>
+      <node ref="Q1" pin="2"/>
+      <node ref="U2" pin="5"/>
+      <node ref="C6" pin="2"/>
+      <node ref="U2" pin="3"/>
+      <node ref="Q3" pin="2"/>
+      <node ref="Q2" pin="2"/>
+      <node ref="Q4" pin="2"/>
+      <node ref="CONN_1" pin="B10"/>
+      <node ref="Q6" pin="2"/>
+      <node ref="C1" pin="2"/>
+      <node ref="CONN_1" pin="B9"/>
+      <node ref="Q5" pin="2"/>
+      <node ref="CONN_1" pin="B11"/>
+      <node ref="Q13" pin="2"/>
+      <node ref="U2" pin="21"/>
+    </net>
+    <net code="22" name="Net-(Q1-Pad3)">
+      <node ref="R3" pin="1"/>
+      <node ref="U2" pin="19"/>
+      <node ref="Q1" pin="3"/>
+    </net>
+    <net code="23" name="Net-(CONN_1-PadB6)">
+      <node ref="CONN_1" pin="B6"/>
+      <node ref="R1" pin="2"/>
+    </net>
+    <net code="24" name="V_BATT">
+      <node ref="CONN_1" pin="B1"/>
+      <node ref="P4" pin="1"/>
+      <node ref="CONN_1" pin="B5"/>
+      <node ref="CONN_1" pin="B2"/>
+      <node ref="CONN_1" pin="B3"/>
+      <node ref="CONN_1" pin="B4"/>
+      <node ref="P3" pin="1"/>
+      <node ref="P1" pin="1"/>
+      <node ref="D1" pin="2"/>
+      <node ref="P6" pin="1"/>
+      <node ref="P2" pin="1"/>
+      <node ref="P5" pin="1"/>
+    </net>
+    <net code="25" name="DI5_MIC">
+      <node ref="R21" pin="1"/>
+      <node ref="Q7" pin="3"/>
+      <node ref="U2" pin="28"/>
+    </net>
+    <net code="26" name="DI4_MIC">
+      <node ref="Q6" pin="3"/>
+      <node ref="U2" pin="27"/>
+      <node ref="R20" pin="1"/>
+    </net>
+    <net code="27" name="DI3_MIC">
+      <node ref="R19" pin="1"/>
+      <node ref="U2" pin="26"/>
+      <node ref="Q5" pin="3"/>
+    </net>
+    <net code="28" name="DI2_MIC">
+      <node ref="R18" pin="1"/>
+      <node ref="Q4" pin="3"/>
+      <node ref="U2" pin="25"/>
+    </net>
+    <net code="29" name="DI1_MIC">
+      <node ref="U2" pin="24"/>
+      <node ref="Q3" pin="3"/>
+      <node ref="R17" pin="1"/>
+    </net>
+    <net code="30" name="SS">
+      <node ref="U2" pin="14"/>
+      <node ref="U3" pin="16"/>
+    </net>
+    <net code="31" name="Net-(D1-Pad1)">
+      <node ref="F1" pin="2"/>
+      <node ref="D1" pin="1"/>
+    </net>
+    <net code="32" name="Net-(C7-Pad2)">
+      <node ref="X1" pin="2"/>
+      <node ref="U2" pin="7"/>
+      <node ref="R5" pin="2"/>
+      <node ref="C7" pin="2"/>
+    </net>
+    <net code="33" name="DI0_MIC">
+      <node ref="R16" pin="1"/>
+      <node ref="Q2" pin="3"/>
+      <node ref="U2" pin="23"/>
+    </net>
+    <net code="34" name="Net-(C8-Pad2)">
+      <node ref="X1" pin="1"/>
+      <node ref="R5" pin="1"/>
+      <node ref="C8" pin="2"/>
+      <node ref="U2" pin="8"/>
+    </net>
+    <net code="35" name="DO2">
+      <node ref="U2" pin="1"/>
+      <node ref="R24" pin="2"/>
+    </net>
+    <net code="36" name="Net-(C2-Pad2)">
+      <node ref="C2" pin="2"/>
+      <node ref="SERIAL_1" pin="3"/>
+    </net>
+    <net code="37" name="DO3">
+      <node ref="R25" pin="2"/>
+      <node ref="U2" pin="2"/>
+    </net>
+    <net code="38" name="DO1">
+      <node ref="U2" pin="13"/>
+      <node ref="R23" pin="2"/>
+    </net>
+    <net code="39" name="INT">
+      <node ref="U3" pin="12"/>
+      <node ref="U2" pin="32"/>
+    </net>
+    <net code="40" name="DO0">
+      <node ref="R22" pin="2"/>
+      <node ref="U2" pin="12"/>
+    </net>
+    <net code="41" name="TXD">
+      <node ref="U2" pin="31"/>
+      <node ref="SERIAL_1" pin="1"/>
+    </net>
+    <net code="42" name="DO5">
+      <node ref="R27" pin="2"/>
+      <node ref="U2" pin="10"/>
+    </net>
+    <net code="43" name="DO4">
+      <node ref="R26" pin="2"/>
+      <node ref="U2" pin="9"/>
+    </net>
+    <net code="44" name="RST">
+      <node ref="R6" pin="2"/>
+      <node ref="C2" pin="1"/>
+      <node ref="ICSP_1" pin="5"/>
+      <node ref="U2" pin="29"/>
+    </net>
+    <net code="45" name="SCK">
+      <node ref="U3" pin="13"/>
+      <node ref="U2" pin="17"/>
+      <node ref="ICSP_1" pin="3"/>
+    </net>
+    <net code="46" name="MOSI">
+      <node ref="U2" pin="15"/>
+      <node ref="ICSP_1" pin="4"/>
+      <node ref="U3" pin="14"/>
+    </net>
+    <net code="47" name="5V">
+      <node ref="R3" pin="2"/>
+      <node ref="C11" pin="2"/>
+      <node ref="R17" pin="2"/>
+      <node ref="R16" pin="2"/>
+      <node ref="U2" pin="18"/>
+      <node ref="R19" pin="2"/>
+      <node ref="R6" pin="1"/>
+      <node ref="R21" pin="2"/>
+      <node ref="R4" pin="2"/>
+      <node ref="R20" pin="2"/>
+      <node ref="R18" pin="2"/>
+      <node ref="C1" pin="1"/>
+      <node ref="U1" pin="1"/>
+      <node ref="ICSP_1" pin="2"/>
+      <node ref="C5" pin="1"/>
+      <node ref="C4" pin="1"/>
+      <node ref="U2" pin="4"/>
+      <node ref="U3" pin="18"/>
+      <node ref="U4" pin="3"/>
+      <node ref="R7" pin="1"/>
+      <node ref="C12" pin="2"/>
+      <node ref="U2" pin="6"/>
+    </net>
+    <net code="48" name="MISO">
+      <node ref="ICSP_1" pin="1"/>
+      <node ref="U3" pin="15"/>
+      <node ref="U2" pin="16"/>
+    </net>
+    <net code="49" name="Net-(C9-Pad1)">
+      <node ref="U3" pin="7"/>
+      <node ref="C9" pin="1"/>
+      <node ref="X2" pin="2"/>
+    </net>
+    <net code="50" name="Net-(C10-Pad1)">
+      <node ref="U3" pin="8"/>
+      <node ref="C10" pin="1"/>
+      <node ref="X2" pin="1"/>
+    </net>
+    <net code="51" name="Net-(CAN_TERM_1-Pad2)">
+      <node ref="CAN_TERM_1" pin="2"/>
+      <node ref="R9" pin="2"/>
+    </net>
+    <net code="52" name="Net-(U3-Pad6)">
+      <node ref="U3" pin="6"/>
+    </net>
+    <net code="53" name="Net-(U3-Pad10)">
+      <node ref="U3" pin="10"/>
+    </net>
+    <net code="54" name="Net-(U3-Pad11)">
+      <node ref="U3" pin="11"/>
+    </net>
+    <net code="55" name="Net-(R8-Pad2)">
+      <node ref="U4" pin="8"/>
+      <node ref="R8" pin="2"/>
+    </net>
+    <net code="56" name="Net-(U3-Pad1)">
+      <node ref="U4" pin="1"/>
+      <node ref="U3" pin="1"/>
+    </net>
+    <net code="57" name="Net-(U3-Pad2)">
+      <node ref="U3" pin="2"/>
+      <node ref="U4" pin="4"/>
+    </net>
+    <net code="58" name="Net-(R7-Pad2)">
+      <node ref="U3" pin="17"/>
+      <node ref="R7" pin="2"/>
+    </net>
+    <net code="59" name="Net-(U3-Pad3)">
+      <node ref="U3" pin="3"/>
+    </net>
+    <net code="60" name="Net-(U4-Pad5)">
+      <node ref="U4" pin="5"/>
+    </net>
+    <net code="61" name="Net-(U3-Pad5)">
+      <node ref="U3" pin="5"/>
+    </net>
+    <net code="62" name="Net-(U3-Pad4)">
+      <node ref="U3" pin="4"/>
+    </net>
+    <net code="63" name="Net-(D5-Pad2)">
+      <node ref="D5" pin="2"/>
+      <node ref="Q10" pin="3"/>
+      <node ref="P3" pin="5"/>
+    </net>
+    <net code="64" name="Net-(Q10-Pad1)">
+      <node ref="R24" pin="1"/>
+      <node ref="Q10" pin="1"/>
+    </net>
+    <net code="65" name="Net-(D6-Pad2)">
+      <node ref="P4" pin="5"/>
+      <node ref="D6" pin="2"/>
+      <node ref="Q11" pin="3"/>
+    </net>
+    <net code="66" name="Net-(Q11-Pad1)">
+      <node ref="Q11" pin="1"/>
+      <node ref="R25" pin="1"/>
+    </net>
+    <net code="67" name="Net-(Q9-Pad1)">
+      <node ref="Q9" pin="1"/>
+      <node ref="R23" pin="1"/>
+    </net>
+    <net code="68" name="Net-(D4-Pad2)">
+      <node ref="Q9" pin="3"/>
+      <node ref="P2" pin="5"/>
+      <node ref="D4" pin="2"/>
+    </net>
+    <net code="69" name="Net-(D8-Pad2)">
+      <node ref="Q13" pin="3"/>
+      <node ref="D8" pin="2"/>
+      <node ref="P6" pin="5"/>
+    </net>
+    <net code="70" name="Net-(Q12-Pad1)">
+      <node ref="R26" pin="1"/>
+      <node ref="Q12" pin="1"/>
+    </net>
+    <net code="71" name="Net-(Q13-Pad1)">
+      <node ref="R27" pin="1"/>
+      <node ref="Q13" pin="1"/>
+    </net>
+    <net code="72" name="Net-(D7-Pad2)">
+      <node ref="D7" pin="2"/>
+      <node ref="P5" pin="5"/>
+      <node ref="Q12" pin="3"/>
+    </net>
+    <net code="73" name="Net-(Q5-Pad1)">
+      <node ref="Q5" pin="1"/>
+      <node ref="R13" pin="1"/>
+    </net>
+    <net code="74" name="Net-(Q4-Pad1)">
+      <node ref="Q4" pin="1"/>
+      <node ref="R12" pin="1"/>
+    </net>
+    <net code="75" name="Net-(Q6-Pad1)">
+      <node ref="Q6" pin="1"/>
+      <node ref="R14" pin="1"/>
+    </net>
+    <net code="76" name="Net-(Q2-Pad1)">
+      <node ref="Q2" pin="1"/>
+      <node ref="R10" pin="1"/>
+    </net>
+    <net code="77" name="Net-(Q3-Pad1)">
+      <node ref="Q3" pin="1"/>
+      <node ref="R11" pin="1"/>
+    </net>
+    <net code="78" name="Net-(D3-Pad2)">
+      <node ref="P1" pin="5"/>
+      <node ref="D3" pin="2"/>
+      <node ref="Q8" pin="3"/>
+    </net>
+    <net code="79" name="Net-(Q8-Pad1)">
+      <node ref="R22" pin="1"/>
+      <node ref="Q8" pin="1"/>
+    </net>
+    <net code="80" name="Net-(Q7-Pad1)">
+      <node ref="R15" pin="1"/>
+      <node ref="Q7" pin="1"/>
+    </net>
+  </nets>
+</export>
